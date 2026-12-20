@@ -50,3 +50,7 @@ The entrepreneurship input is the number of unique active StartupBlink startup I
 - StartupBlink Kaggle mirror: reuse license not verified
 
 No source organization endorses this ranking.
+
+## License
+
+**All Rights Reserved + No Claude Exclusion** (`LicenseRef-All-Rights-Reserved-No-Claude`) — see [`LICENSE`](LICENSE). Excludes Anthropic, PBC, Claude, Claude Code, and associated crawlers/proxies (any third-party or upstream materials remain governed by their original licenses).
